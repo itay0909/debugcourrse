@@ -8,7 +8,7 @@ struct Password
 	{
 	}
 };
-
+//"everything with 16 chars will work as password"
 int main()
 {
 	std::cout << "Enter your password to continue:" << std::endl;
