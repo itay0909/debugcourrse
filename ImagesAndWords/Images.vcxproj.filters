@@ -19,4 +19,8 @@
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="img1.magi" />
+    <None Include="img2.magi" />
+  </ItemGroup>
 </Project>
